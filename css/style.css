@@ -1,0 +1,401 @@
+/* ==========================================
+   GOOGLE FONT & GLOBAL STYLES
+========================================== */
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #f8f9fa;
+    color: #212529;
+    line-height: 1.7;
+}
+
+section {
+    padding: 80px 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* ==========================================
+   NAVBAR
+========================================== */
+
+.navbar {
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.nav-link {
+    margin-left: 18px;
+    color: #495057;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #0d6efd;
+}
+
+/* ==========================================
+   BUTTONS
+========================================== */
+
+.btn {
+    border-radius: 8px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.btn-primary {
+    padding: 12px 28px;
+}
+
+.btn-outline-primary {
+    padding: 12px 28px;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+/* ==========================================
+   HERO SECTION
+========================================== */
+
+.hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+}
+
+.hero h1 {
+    line-height: 1.25;
+}
+
+.hero p {
+    font-size: 1.05rem;
+    max-width: 550px;
+}
+
+.hero img {
+    max-height: 470px;
+    margin: auto;
+    display: block;
+}
+
+/* ==========================================
+   STATISTICS
+========================================== */
+
+.hero h3 {
+    margin-bottom: 5px;
+}
+
+.hero small {
+    font-size: 0.9rem;
+}
+
+/* ==========================================
+   SECTION TITLE
+========================================== */
+
+.section-title {
+    margin-bottom: 50px;
+}
+
+.section-title h2 {
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.section-title p {
+    max-width: 650px;
+    margin: auto;
+    color: #6c757d;
+}
+
+/* ==========================================
+   FEATURE CARD
+========================================== */
+
+.feature-card {
+    border: none;
+    border-radius: 12px;
+    transition: 0.3s ease;
+    padding: 30px 20px;
+    text-align: center;
+    background: #ffffff;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+}
+
+.feature-icon {
+    width: 70px;
+    height: 70px;
+    margin: auto;
+    background: #e9f2ff;
+    color: #0d6efd;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+/* ==========================================
+   BENEFITS
+========================================== */
+
+.benefits-list li {
+    margin-bottom: 15px;
+    font-size: 1rem;
+}
+
+.benefits-list i {
+    color: #0d6efd;
+    margin-right: 10px;
+}
+
+/* ==========================================
+   CTA SECTION
+========================================== */
+
+.cta-section {
+    background: #0d6efd;
+    color: white;
+    border-radius: 15px;
+    padding: 60px;
+}
+
+.cta-section h2 {
+    font-weight: 700;
+}
+
+.cta-section .btn {
+    background: white;
+    color: #0d6efd;
+    border: none;
+}
+
+.cta-section .btn:hover {
+    background: #f1f1f1;
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+footer {
+    background: #ffffff;
+    border-top: 1px solid #dee2e6;
+}
+
+footer a {
+    color: #495057;
+    transition: 0.3s ease;
+}
+
+footer a:hover {
+    color: #0d6efd;
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 991px) {
+
+    .hero {
+        min-height: auto;
+        text-align: center;
+        padding-top: 50px;
+    }
+
+    .hero p {
+        margin: auto;
+    }
+
+    .hero img {
+        margin-top: 40px;
+        max-height: 350px;
+    }
+
+    .navbar-nav {
+        text-align: center;
+        padding-top: 15px;
+    }
+
+    .nav-link {
+        margin-left: 0;
+        padding: 10px 0;
+    }
+
+    .navbar .btn {
+        margin-top: 15px;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    section {
+        padding: 60px 0;
+    }
+
+    .hero h1 {
+        font-size: 2.3rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .cta-section {
+        padding: 35px 20px;
+        text-align: center;
+    }
+
+}
+
+/* ==========================================
+   TRUST SECTION
+========================================== */
+
+.bg-white {
+    background-color: #ffffff !important;
+}
+
+/* ==========================================
+   BENEFITS IMAGE
+========================================== */
+
+.benefits-list li {
+    display: flex;
+    align-items: center;
+}
+
+.benefits-list i {
+    font-size: 18px;
+}
+
+/* ==========================================
+   STATS
+========================================== */
+
+.bg-white h3 {
+    font-size: 2rem;
+}
+
+/* ==========================================
+   CTA SECTION
+========================================== */
+
+.cta-box {
+
+    background: white;
+
+    padding: 60px;
+
+    border-radius: 16px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,.08);
+
+}
+
+.cta-box h2{
+
+    color:#212529;
+
+}
+
+.cta-box p{
+
+    max-width:650px;
+
+    margin:auto;
+
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+.footer{
+
+    background:#ffffff;
+
+    border-top:1px solid #dee2e6;
+
+}
+
+.footer h5{
+
+    margin-bottom:10px;
+
+}
+
+.footer a{
+
+    color:#6c757d;
+
+    transition:.3s;
+
+}
+
+.footer a:hover{
+
+    color:#0d6efd;
+
+}
+
+.social-icons{
+
+    display:flex;
+
+    gap:15px;
+
+}
+
+.social-icons a{
+
+    width:40px;
+
+    height:40px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:#f1f3f5;
+
+    color:#0d6efd;
+
+    transition:.3s;
+
+}
+
+.social-icons a:hover{
+
+    background:#0d6efd;
+
+    color:white;
+
+}
